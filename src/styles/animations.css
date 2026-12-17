@@ -1,0 +1,408 @@
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-bob {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+@keyframes sparkle-pulse {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.12) rotate(6deg);
+    opacity: 1;
+  }
+}
+
+@keyframes note-drift {
+  0% {
+    transform: translateY(6px) scale(0.85) rotate(-8deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-22px) scale(1.05) rotate(8deg);
+    opacity: 0;
+  }
+}
+
+@keyframes print-strip {
+  0% {
+    transform: translateY(-102%);
+    opacity: 0.95;
+    box-shadow: none;
+  }
+  18% {
+    transform: translateY(-102%);
+  }
+  42% {
+    transform: translateY(-64%);
+  }
+  68% {
+    transform: translateY(-28%);
+  }
+  88% {
+    transform: translateY(4px);
+    box-shadow: 0 12px 0 var(--navy-700), 0 20px 30px rgba(30, 46, 82, 0.28);
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+    box-shadow: 0 8px 0 var(--navy-700), var(--shadow-paper);
+  }
+}
+
+@keyframes shutter-flash {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+  45% {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes camera-snap {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  20% {
+    transform: scale(1.06) translateY(-3px) rotate(-2deg);
+  }
+  45% {
+    transform: scale(0.98) translateY(2px) rotate(1deg);
+  }
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cursor-nudge {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(4px, 4px);
+  }
+}
+
+@keyframes gift-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(-5deg) scale(1.04);
+  }
+  50% {
+    transform: rotate(5deg) scale(1.06);
+  }
+  75% {
+    transform: rotate(-3deg) scale(1.04);
+  }
+}
+
+@keyframes gift-unbox {
+  0% {
+    transform: scale(0.84) rotateY(16deg);
+    opacity: 0.7;
+  }
+  48% {
+    transform: scale(1.06) translateY(-8px) rotate(-1.5deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(0.98) translateY(1px) rotate(0.6deg);
+  }
+  100% {
+    transform: scale(1) translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes burst-ring {
+  0% {
+    transform: translate(-50%, -50%) scale(0.25);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.75);
+    opacity: 0;
+  }
+}
+
+@keyframes stamp-slam {
+  0% {
+    transform: scale(1.9) rotate(-14deg);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(0.94) rotate(-2deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-2deg);
+    opacity: 1;
+  }
+}
+
+@keyframes sparkle-burst-l {
+  0% {
+    transform: translate(0, 0) scale(0.4) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-44px, -46px) scale(1.1) rotate(-24deg);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkle-burst-r {
+  0% {
+    transform: translate(0, 0) scale(0.4) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(44px, -46px) scale(1.1) rotate(24deg);
+    opacity: 0;
+  }
+}
+
+@keyframes polaroid-sway {
+  0%,
+  100% {
+    transform: rotate(calc(var(--tilt, 0deg) - 1.5deg)) translateY(0px);
+  }
+  50% {
+    transform: rotate(calc(var(--tilt, 0deg) + 1.5deg)) translateY(-5px);
+  }
+}
+
+@keyframes film-glide {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes heart-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.18);
+  }
+  70% {
+    transform: scale(0.95);
+  }
+}
+
+@keyframes yes-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes emote-scatter {
+  0% {
+    opacity: 0;
+    transform: translate(0, 12px) scale(0.4) rotate(0deg);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(calc(var(--dx, 0px) * 0.25), calc(var(--dy, -60px) * 0.25)) scale(1.18) rotate(calc(var(--rot, 12deg) * 0.4));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx, 0px), var(--dy, -120px)) scale(0.88) rotate(var(--rot, 20deg));
+  }
+}
+
+.anim-enter {
+  animation: card-enter 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-float {
+  animation: float-bob 3.6s ease-in-out infinite;
+}
+
+.anim-sparkle {
+  animation: sparkle-pulse 2.8s ease-in-out infinite;
+}
+
+.anim-cursor {
+  animation: cursor-nudge 1.6s ease-in-out infinite;
+}
+
+.anim-print {
+  animation: print-strip 1.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-flash {
+  animation: shutter-flash 0.58s ease-out both;
+}
+
+.photobooth-camera.is-replaying {
+  animation: camera-snap 0.48s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+.anim-print.is-replaying {
+  animation: print-strip 1.25s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+.anim-flash.is-replaying {
+  animation: shutter-flash 0.58s ease-out both !important;
+}
+
+.polaroid-card--sway {
+  animation: polaroid-sway 4.4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.polaroid-card--sway:hover {
+  animation-play-state: paused;
+}
+
+.filmstrip-item {
+  animation: film-glide 4s ease-in-out infinite;
+}
+
+.filmstrip-item:hover {
+  animation-play-state: paused;
+}
+
+.reasons-heart {
+  animation: heart-beat 2.2s ease-in-out infinite;
+}
+
+.date-yes-btn {
+  animation: yes-pulse 2s ease-in-out infinite;
+}
+
+.date-yes-btn:hover {
+  animation-play-state: paused;
+}
+
+.floating-emote {
+  position: absolute;
+  pointer-events: none;
+  z-index: 45;
+  line-height: 1;
+  user-select: none;
+  will-change: transform, opacity;
+  contain: layout style;
+  animation: emote-scatter 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+}
+
+.vinyl-disc {
+  display: block;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.vinyl-disc svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vinyl-disc.is-spinning {
+  animation: vinyl-spin 3.8s linear infinite;
+}
+
+.vinyl-notes {
+  position: absolute;
+  inset: -6px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.vinyl-notes.is-playing {
+  opacity: 1;
+}
+
+.vinyl-notes__item {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+}
+
+.vinyl-notes.is-playing .vinyl-notes__item--a {
+  top: 4px;
+  left: 6px;
+  animation: note-drift 2.1s ease-in-out infinite;
+}
+
+.vinyl-notes.is-playing .vinyl-notes__item--b {
+  bottom: 10px;
+  right: 4px;
+  animation: note-drift 2.4s ease-in-out 0.8s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-enter,
+  .anim-float,
+  .anim-sparkle,
+  .anim-cursor,
+  .anim-print,
+  .anim-flash,
+  .vinyl-notes__item,
+  .is-just-opened,
+  .gift-burst-ring,
+  .gift-sparkle-pop,
+  .gift-badge--slam,
+  .polaroid-card--sway,
+  .filmstrip-item,
+  .reasons-heart,
+  .date-yes-btn {
+    animation: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
